@@ -1,0 +1,24 @@
+year,pct_deviation,is_declared_drought_year,enso_phase
+1901,-15,True,Neutral/Unknown
+1904,-12,True,Neutral/Unknown
+1905,-16,True,Neutral/Unknown
+1911,-14,True,Neutral/Unknown
+1918,-24,True,Neutral/Unknown
+1920,-16,True,Neutral/Unknown
+1941,-15,True,Neutral/Unknown
+1951,-13,True,Neutral/Unknown
+1965,-17,True,El Nino
+1966,-13,True,Neutral/Unknown
+1968,-11,True,Neutral/Unknown
+1972,-23,True,El Nino
+1974,-12,True,Neutral/Unknown
+1979,-17,True,Neutral/Unknown
+1982,-14,True,El Nino
+1985,-11,True,Neutral/Unknown
+1986,-13,True,Neutral/Unknown
+1987,-18,True,El Nino
+2002,-22,True,El Nino
+2004,-13,True,El Nino
+2009,-22,True,El Nino
+2014,-14,True,El Nino
+2015,-14,True,El Nino

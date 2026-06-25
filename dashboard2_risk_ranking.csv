@@ -1,0 +1,25 @@
+state,region,storage_score,historical_recurrence_score,agri_dependency_score,enso_iod_score,composite_risk_score,risk_tier,extraction_stage_pct,category,pct_departure,risk_rank
+Jharkhand,Eastern,66.1,66.7,87.2,70.0,71.1,Severe,31.43,Safe,-69.0,1
+Mizoram,North-Eastern,99.7,0.0,92.0,70.0,68.8,High,3.95,Safe,-34.0,2
+West Bengal,Eastern,100.0,33.3,28.4,70.0,64.5,High,45.63,Semi-Critical,0.0,3
+Odisha,Eastern,51.3,66.7,67.7,70.0,61.2,High,48.23,Safe,-47.0,4
+Karnataka,Southern,77.0,33.3,56.3,70.0,60.9,High,68.44,Semi-Critical,-40.0,5
+Rajasthan,Northern,35.4,100.0,45.5,70.0,58.8,High,149.86,Over-Exploited,41.0,6
+Maharashtra,Western,44.4,66.7,60.7,70.0,57.1,High,52.99,Semi-Critical,-82.0,7
+Bihar,Eastern,46.3,66.7,34.4,70.0,52.6,High,45.54,Semi-Critical,-42.0,8
+Meghalaya,North-Eastern,63.7,0.0,80.0,70.0,52.0,High,,Safe,,9
+Nagaland,North-Eastern,55.3,0.0,80.0,70.0,48.6,Moderate,,Safe,,10
+Goa,Western,66.3,0.0,50.0,70.0,47.0,Moderate,,Safe,,11
+Gujarat,Western,0.0,100.0,55.0,70.0,46.5,Moderate,,Safe-to-Semi-Critical,,12
+Tamil Nadu,Southern,62.1,0.0,50.0,70.0,45.3,Moderate,,Semi-Critical,,13
+Telangana,Southern,58.2,0.0,55.0,70.0,44.8,Moderate,,Safe-to-Semi-Critical,,14
+Chhattisgarh,Central,28.2,33.3,70.0,70.0,44.1,Moderate,,Safe,,15
+Kerala,Southern,62.3,0.0,40.0,70.0,43.4,Moderate,,Safe,,16
+Madhya Pradesh,Central,31.8,0.0,65.0,70.0,36.2,Moderate,,Safe,,17
+Assam,North-Eastern,27.8,0.0,70.0,70.0,35.6,Moderate,,Safe,,18
+Punjab,Northern,58.4,0.0,2.0,70.0,34.3,Moderate,163.76,Over-Exploited,,19
+Tripura,Eastern,27.0,0.0,50.0,70.0,31.3,Moderate,,Safe,,20
+Himachal Pradesh,Northern,30.1,0.0,40.0,70.0,30.5,Moderate,,Safe,,21
+Uttarakhand,Central,20.6,0.0,45.0,70.0,27.7,Low,,Safe,,22
+Andhra Pradesh,Southern,6.9,0.0,50.0,70.0,23.3,Low,,Safe,,23
+Uttar Pradesh,Central,1.9,0.0,10.0,70.0,13.3,Low,,Semi-Critical,-39.0,24
